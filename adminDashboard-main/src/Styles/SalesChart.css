@@ -1,0 +1,124 @@
+.sales-chart-container {
+  width: 100%;
+  height: auto;
+  background-color: #f5f6fa;
+  box-sizing: border-box;
+}
+
+.sales-chart {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.sales-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.sales-header h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.slopall,
+.slopall2 {
+  padding: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  background-color: #f5f7fa;
+}
+
+.slopall:hover,
+.slopall2:hover {
+  cursor: pointer;
+  background-color: #e0e0e0;
+}
+
+.deals-table {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead tr {
+  background-color: #f5f7fa;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.product-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-info img {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 16px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.status.delivered {
+  background-color: #10b981;
+}
+
+.status.pending {
+  background-color: #f59e0b;
+}
+
+.status.rejected {
+  background-color: #ef4444;
+}
+
+@media (max-width: 900px) {
+  .sales-header h3 {
+    font-size: 16px;
+  }
+
+  .slopall,
+  .slopall2 {
+    font-size: 12px;
+    padding: 4px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th,
+  td {
+    padding: 6px;
+  }
+
+  .product-info img {
+    width: 28px;
+    height: 28px;
+  }
+}

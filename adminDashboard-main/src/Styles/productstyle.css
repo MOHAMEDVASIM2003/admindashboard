@@ -1,0 +1,166 @@
+/* Keyframes for Animations (optional, but included for subtle effects) */
+@keyframes slideIn {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Products Grid */
+.products-grid {
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.products-grid-wrapper {
+  display: grid;
+  /* Adjust grid columns based on screen width (882px) */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Product Card */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: slideIn 0.5s ease-out;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.product-image-container {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.product-image {
+  width: 100%;
+  height: 150px; /* Adjusted for smaller screen height */
+  object-fit: cover;
+  border-radius: 6px;
+  background-color: #f3f4f6;
+  transition: transform 0.3s ease;
+}
+
+.product-image:hover {
+  transform: scale(1.02);
+}
+
+.product-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.product-title {
+  font-size: 0.9rem; /* Adjusted for smaller screen */
+  font-weight: 600;
+  color: #1a202c;
+  flex: 1;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.favorite-button {
+  margin-left: 8px;
+  padding: 4px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.favorite-button:hover {
+  background-color: #f7fafc;
+  transform: scale(1.1);
+}
+
+.favorite-button:active {
+  animation: bounce 0.4s ease;
+}
+
+.favorite-icon {
+  width: 16px;
+  height: 16px;
+  transition: color 0.3s ease;
+}
+
+.favorite-icon.favorited {
+  color: #ff0000;
+  fill: currentColor;
+}
+
+.favorite-icon.not-favorited {
+  color: #4b5563;
+  fill: currentColor;
+}
+
+.favorite-icon.not-favorited:hover {
+  color: #ff0000;
+}
+
+.product-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 4px;
+}
+
+.product-stock {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.product-colors {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+}
+
+.color-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #e0e0e0;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.color-swatch:hover {
+  transform: scale(1.2);
+}

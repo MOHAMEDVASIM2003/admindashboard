@@ -1,0 +1,186 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 15vh;
+  background-color: white;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  z-index: 10;
+}
+
+.firsthead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hmicon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 5px 12px;
+  width: 40vw;
+  max-width: 400px;
+  background: #f5f5f5;
+}
+
+.srch-icon {
+  color: #7b7777;
+  font-size: 16px;
+}
+
+.inp-search {
+  width: 100%;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.not-icon {
+  height: 32px;
+  width: 32px;
+}
+
+.not-above {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 16px;
+  height: 16px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+  line-height: 16px;
+  border-radius: 50%;
+}
+
+.imgflag {
+  height: 16px;
+  width: 32px;
+}
+
+.alladmin {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.picdet {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.textdet {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.admin-text1 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #2D3748;
+}
+
+.admin-text2 {
+  font-size: 12px;
+  color: #4A5568;
+}
+
+.downarr {
+  height: 16px;
+  width: 16px;
+  color: #565656;
+  border: 1px solid #5C5C5C;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 8px 12px;
+  }
+
+  .search-bar {
+    width: 30vw;
+    max-width: 200px;
+  }
+
+  .inp-search {
+    font-size: 14px;
+  }
+
+  .srch-icon {
+    font-size: 14px;
+  }
+
+  .hmicon {
+    font-size: 18px;
+  }
+
+  .notification-wrapper {
+    display: inline-block;
+  }
+
+  .not-icon {
+    height: 28px;
+    width: 28px;
+  }
+
+  .not-above {
+    width: 14px;
+    height: 14px;
+    font-size: 10px;
+    line-height: 14px;
+    top: -6px;
+    right: -6px;
+  }
+
+  .imgflag {
+    height: 14px;
+    width: 28px;
+  }
+
+  .picdet {
+    height: 32px;
+    width: 32px;
+  }
+
+  .admin-text1 {
+    font-size: 13px;
+  }
+
+  .admin-text2 {
+    font-size: 11px;
+  }
+
+  .downarr {
+    height: 14px;
+    width: 14px;
+    padding: 3px;
+  }
+}

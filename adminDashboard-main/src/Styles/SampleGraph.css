@@ -1,0 +1,203 @@
+.chartandcard {
+  width: 100%;
+  height: 150%;
+  background-color: #f5f6fa;
+  box-sizing: border-box;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 100%;
+  min-height: 160px; /* Ensure minimum height for charts */
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.chart-header h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #1A202C;
+}
+
+.samptit {
+  color: #1A202C;
+}
+
+.choosesamp {
+  padding: 4px 8px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 4px;
+  background-color: #f5f7fa;
+  border: 1px solid #CBD5E0;
+  cursor: pointer;
+}
+
+.choosesamp:hover {
+  background-color: #e0e0e0;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  width: 100%;
+}
+
+.info-card {
+  border-radius: 8px;
+  padding: 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.info-card:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  transform: scale(1.02);
+  transition: transform 0.3s ease-in;
+}
+
+.info-card h4 {
+  margin: 0 0 8px;
+  color: #2D3748;
+  font-size: 14px;
+}
+
+.info-card p {
+  color: #4A5568;
+  margin: 4px 0;
+}
+
+.customer-stats {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.newcust {
+  color: darkgoldenrod;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.repcust {
+  color: gray;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.carousel {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 160px; /* Match chart heights */
+}
+
+.feattit {
+  margin: 0 0 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.product-img {
+  width: 100px;
+  height: 140px;
+  object-fit: contain;
+}
+
+.arrow {
+  position: absolute;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 50%;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.arrow.left {
+  left: 8px;
+}
+
+.arrow.right {
+  right: 8px;
+}
+
+.product-name {
+  font-weight: bold;
+  font-size: 13px;
+  margin: 8px 0 4px;
+}
+
+.product-price {
+  color: #6366f1;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .cards-container {
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .info-card {
+    flex: 1 1 100%;
+  }
+
+  .chart-header h3 {
+    font-size: 14px;
+  }
+
+  .choosesamp {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+
+  .product-img {
+    width: 80px;
+    height: 120px;
+  }
+
+  .arrow {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+
+  .info-card h4,
+  .feattit {
+    font-size: 13px;
+  }
+
+  .newcust,
+  .repcust {
+    font-size: 13px;
+  }
+}

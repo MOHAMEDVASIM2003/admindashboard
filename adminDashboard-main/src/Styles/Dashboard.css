@@ -1,0 +1,71 @@
+.dashboard {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.dbandsldb {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.slopalldb {
+  padding: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  background-color: #f5f7fa;
+}
+
+.slopalldb:hover {
+  cursor: pointer;
+  background-color: #e0e0e0;
+}
+
+.dashboard h2 {
+  font-size: 24px;
+  margin: 0;
+  color: #333;
+}
+
+.cards-row {
+  display: flex;
+  flex-wrap: nowrap; /* Ensure cards stay in one row */
+  gap: 16px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.cards-row > * {
+  flex: 1 1 calc(25% - 16px);
+  min-width: 150px;
+  max-width: 250px;
+}
+
+@media (max-width: 600px) {
+  .cards-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .cards-row > * {
+    flex: 1 1 calc(50% - 8px);
+    min-width: 140px;
+  }
+
+  .dashboard h2 {
+    font-size: 20px;
+  }
+
+  .slopalldb {
+    font-size: 12px;
+    padding: 6px;
+  }
+}

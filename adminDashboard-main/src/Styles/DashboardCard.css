@@ -1,0 +1,101 @@
+.dashboard-card {
+  flex: 1; /* Each card takes equal space */
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  min-width: 150px; /* Minimum width to prevent squeezing */
+  max-width: 250px; /* Maximum width to fit in row */
+  height: 140px; /* Reduced height to fit within 85vh */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+
+.titwithicon {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px; /* Reduced gap for better fit */
+}
+
+.imgs {
+  height: 32px;
+  width: 32px;
+  padding: 4px;
+  box-shadow: 0px 0px 8px lightgreen;
+  border-radius: 50%;
+}
+
+.card-change.down-text {
+  color: red;
+  font-weight: bold;
+}
+
+.dashboard-card:hover {
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  transform: scale(1.05); /* Reduced scale to avoid overlap */
+  cursor: pointer;
+}
+
+.dark-mode .dashboard-card {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #666;
+  margin: 0;
+}
+
+.dark-mode .card-title {
+  color: white;
+}
+
+.card-value {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.card-change {
+  font-size: 14px;
+  color: #10b981;
+  font-weight: bold;
+}
+
+.purple { border-left: 4px solid #a78bfa; }
+.yellow { border-left: 4px solid #facc15; }
+.green { border-left: 4px solid #22c55e; }
+.red { border-left: 4px solid #ef4444; }
+
+@media (max-width: 900px) {
+  .dashboard-card {
+    min-width: 120px;
+    max-width: 200px;
+    height: 120px;
+    padding: 10px;
+  }
+
+  .card-title {
+    font-size: 14px;
+  }
+
+  .card-value {
+    font-size: 18px;
+  }
+
+  .card-change {
+    font-size: 12px;
+  }
+
+  .imgs {
+    height: 28px;
+    width: 28px;
+  }
+}
